@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Past the Mouth</title>
+<meta name="description" content="Starter, incorporation, and the archive that is eaten. A revisit of A Million Micro Plateaus.">
+<link rel="stylesheet" href="style.css?v=8">
+</head>
+<body>
+
+<canvas id="gl" aria-hidden="true"></canvas>
+<canvas id="ov" aria-hidden="true"></canvas>
+<div class="guides" aria-hidden="true"></div>
+
+<nav class="nav">
+  <a class="logo" href="#top"><span class="eye"></span>Past the Mouth</a>
+</nav>
+
+<div class="hud" id="hud">
+  <span class="slides"><button class="chip blue" type="button" data-slide="0">A · Yogurt</button><button class="chip" type="button" data-slide="1">B · Kimchi</button></span>
+  <span class="chip">Field <b id="r-field">yogurt · batch 41</b></span>
+  <span class="chip">Focus <b id="r-focus">z 0.0 µm</b></span>
+  <span class="chip">Indexed <b id="r-index">0 / 0</b></span>
+  <span class="chip">State <b id="r-state">living</b></span>
+</div>
+
+<aside class="card" id="card" aria-live="polite">
+  <i class="c tl"></i><i class="c tr"></i><i class="c bl"></i><i class="c br"></i>
+  <div class="card-head"><span class="chip blue" id="card-tag">Record</span><span id="card-id"></span></div>
+  <dl id="card-body"></dl>
+</aside>
+
+<main id="top">
+
+<section class="hero" data-k="hero">
+  <div class="hero-text">
+    <h1>Past the Mouth</h1>
+    <p class="lede">Starter, incorporation, and the archive that is eaten</p>
+  </div>
+</section>
+
+<section class="intro" id="intro" data-k="intro">
+  <div class="intro-pin">
+    <div class="stmts">
+      <div class="stmt" data-at="0.02"><span class="chip">01</span><p>A starter is a memory kept outside the body.</p></div>
+      <div class="stmt" data-at="0.27"><span class="chip">02</span><p>It can be copied, handed on, and outlive whoever kept it.</p></div>
+      <div class="stmt" data-at="0.52"><span class="chip">03</span><p>Recordings, archives, jars: this is where memory goes when it leaves us.</p></div>
+      <div class="stmt" data-at="0.77"><span class="chip blue">04</span><p class="big">Then it is eaten.</p></div>
+    </div>
+  </div>
+</section>
+
+<article class="essay" id="essay">
+
+<section data-k="record">
+  <header><span class="chip">01</span><span class="chip blue">Record</span></header>
+  <h2>Where the Record Stops</h2>
+  <p>When a food culture is studied, its photographs, recipes and vessels are placed in the archive. The tracking usually stops at the moment the food is eaten.</p>
+  <p>In 2023 I filmed my grandmother making kimchi. The footage shows her pink gloves still in the basin, a hand holding a cabbage open, the other ingredients being cut, the seasoning being mixed, and a stone pressed down on top of the fermenting crock. It does not show how much, or for how long. I still do not know how to make her kimchi. The image is quite clear but the recipe is not in it.</p>
+  <p>What the footage cannot follow is what happened after the kimchi was eaten. Where does the record go once the food has entered a body? And what would have to be true for that destination to be called an archive?</p>
+  <p>Drawing on Bernard Stiegler's concept of tertiary retention, which names memory held outside the body, and on Maurizio Meloni's account of biology as memory, this essay argues that the assemblage of body and microbe is a special form of archive. This archive is organic, mutable and ephemeral, and its instability is a trait of archives in general rather than a defect of this one. The argument stays with two cases from my own family. My father makes yogurt from a Beijing yogurt he likes, using one batch to start the next. My grandmother keeps no starter and she makes the judgments again each time.</p>
+  <p>The first question is what is being kept before anything is eaten.</p>
+</section>
+
+<section data-k="starter">
+  <header><span class="chip">02</span><span class="chip blue">Starter</span></header>
+  <h2>What a Starter Keeps</h2>
+  <p>My father makes his own yogurt by back-slopping. A portion of a finished batch is stirred into fresh milk, and the bacteria in it start the next one. My father's side of the family is from Beijing, and the yogurt he makes at home began from his favorite Beijing yogurt brand (Lao Beijing, “old Beijing” yogurt). A judgment of taste that sounds entirely private had a material consequence: this culture, and not another, was chosen to start the next batch, and has been chosen again with every batch since. Here it is possible to say how a choice entered the making, and who made it. <a class="slide-link" href="#" data-slide="0">View slide A · yogurt</a></p>
+  <p>My grandmother's kimchi has no such portion. Nothing is added to start it. The bacteria that ferment it come in on the raw ingredients, on the napa cabbage and the garlic.<a class="fn" data-n="1">1</a> What she carries from one making to the next is her own set of judgments, which come from making it again each time. Salt, vessel and time are only a list of conditions. What matters is who knows how to adjust them. <a class="slide-link" href="#" data-slide="1">View slide B · kimchi</a></p>
+  <p>In both kitchens something is kept. The mechanism explains how a culture, or a way of making, continues from one batch to the next. It does not explain why that continuation should be called memory. That question needs a concept of memory kept outside the body.</p>
+</section>
+
+<section data-k="retention">
+  <header><span class="chip">03</span><span class="chip blue">Retention</span></header>
+  <h2>Retention, Alive</h2>
+  <p>Retention is Husserl's word for the way consciousness holds on to what has just passed. His example is a melody: when I hear a note, the note before it has not vanished but is still held in the present of listening, and without that holding there would be separate sounds and no melody. Husserl calls this primary retention, and he distinguishes it from secondary retention, which is recollection in the ordinary sense, as when I remember tomorrow the melody I heard today. Stiegler adds a third kind. Tertiary retention is memory deposited outside any consciousness, in tools, writing and recordings.<a class="fn" data-n="2">2</a> It matters to Stiegler for two reasons. It allows a person to inherit a past that she did not live, because the deposit outlasts the experience that produced it. It also conditions the other two kinds, since what I notice and what I recall are selected in part by what has already been kept for me.</p>
+  <p>My father's yogurt can be read as a retention of this third kind. The culture is kept outside his body, it reached him through the work of makers he never met, and by using it he continues a history of making that he did not live through. The second of Stiegler's points applies as well. My father's liking for one brand was a selection, and once that selection was deposited in a jar it began to condition what everyone who eats from the jar is able to taste.</p>
+  <p>Stiegler's example turns on what a recording allows a listener to do. I can play the same recording over and over. By the time I hear it again, the first hearing has already shaped what I notice in the second.<a class="fn" data-n="3">3</a> In my father's kitchen, the material offered a second time has itself changed. Each time he does this, the material itself changes. Someone else can take up the starter and continue a history of making they did not live through. What they receive is that history in its present state. They can make another batch with it but they cannot replay the first.</p>
+  <p>I can replay my grandmother rubbing the seasoning into the cabbage. I can see when she stops. I would still have to ask her how she knew she had mixed it enough. My father's starter leaves me with questions of the same kind. How warm should I keep the milk? How will I know when the yogurt is ready? Yet before he has answered either question, his choice has already reached me. There in my spoon is some of the culture he first chose for its taste. What crosses into my body if I eat it?</p>
+</section>
+
+<section data-k="body" class="melt">
+  <header><span class="chip">04</span><span class="chip blue">Incorporation</span></header>
+  <h2>What Crosses into a Body</h2>
+  <p class="interlude">Eaten, the record becomes again a memory that can change, and forget.</p>
+  <p>My father's preference reaches the eater in a peculiar form. Someone can eat the yogurt his choice made possible without learning anything about his taste in Beijing brands. My grandmother's judgments reach the table in the cabbage she has prepared. I can eat what her sense of timing produced and finish the meal knowing no more about the timing than before. This is what I mean by incorporation. A body takes in material whose history includes somebody else's decisions. What reaches it and what it can subsequently recount are already different things.</p>
+  <p>Maurizio Meloni approaches a related problem at the scale of a cell. In his discussion of epigenetic memory, cells can maintain a state “after the disappearance of any triggering signal.”<a class="fn" data-n="4">4</a> A biologist can ask how an earlier encounter continues to matter to a living system even when the original signal is gone. Meloni also notices how readily descriptions of epigenetics reach for “typographic metaphors of imprinting.”<a class="fn" data-n="5">5</a> His caution bears on my own temptation to say that my grandmother's craft is written into a body. Once I call it writing, I have quietly promised the reader that somebody might decipher it. There is no alphabet that could tell us how long she waited.</p>
+  <p>Microbes give this argument both a material scale and a limit. In one human study, 21 participants drank a fermented milk containing <i>L. casei</i> Shirota for two weeks. During intake, live bacteria were recovered from the stool samples of every participant; two weeks after they stopped, the strain could no longer be detected in most of them.<a class="fn" data-n="6">6</a> The study reports when a strain could be detected in a sample. It offers no interval by which to date the end of a cultural practice, or the duration of an encounter's effects in any particular body.</p>
+  <p>What kind of archive is this, then? It is organic, mutable and perishable. It keeps effects and loses provenance. It has no reading room.</p>
+  <p class="pull">With these properties, can the word archive still be used?</p>
+</section>
+
+<section data-k="labour">
+  <header><span class="chip">05</span><span class="chip blue">Labour</span></header>
+  <h2>What Warrants the Word Archive?</h2>
+  <p>B. M. Watson has asked scholars to stop calling things archives.<a class="fn" data-n="7">7</a> The part of that criticism that bears most on this essay concerns labour. Materials become available to a researcher because people have selected, arranged and maintained them. A scholar who writes of discovering something in “the archive” can make all the people who made that discovery possible disappear at that very moment.</p>
+  <p>My claim runs exactly this risk. To say that the microbes themselves are an archive would be to give them the credit for my grandmother's decisions. She knew when to put down the stone. Similarly, my father chose a yogurt, worked out his own way of fermenting it, and has kept repeating it. The term archive earns its place here to the extent that it makes us answerable for that whole relation. What was carried forward? Whose work made the passage possible? Where does the evidence end?</p>
+  <p>Looking at the footage again, I can point to the gesture my grandmother made and to the frame I chose to keep. The interval between those two decisions matters. She was making kimchi. I was deciding what someone else would later see of her making it. Both decisions govern what reaches a later person. Only one of us knew how to finish the batch. My record of our encounter owes its existence to her knowledge and still gives me remarkably limited access to it.</p>
+  <p>The same questions extend beyond the home kitchen. My father's starter arrived as a ready-made commodity. Somebody had already made choices about what that yogurt should taste like and how to produce it again. Buying it and using it to begin a batch at home brought those decisions into a family practice. I can locate the purchase and my father's choice in that history. The makers whose work preceded his purchase are harder for me to name. An account of provenance ought to register that unevenness. Calling the product traditional, familial or industrial would settle very little about who carried the practice forward.</p>
+</section>
+
+<section data-k="end">
+  <header><span class="chip">06</span><span class="chip blue">Conclusion</span></header>
+  <h2>Conclusion</h2>
+  <p>I began with a recording of my grandmother lowering a stone onto a crock. I can replay the moment she sets it down as many times as I like. At the table, the same question of timing takes a different form. I can eat the result of her knowing how long to wait and come away from the meal still unable to say how long that was. Her judgment has reached me in a form I could never use to reconstruct it.</p>
+  <p>This is the sense in which I call the encounter between bodies and microbes archival. In my father's kitchen, a preference for one Beijing yogurt helped determine what went into the next batch. In my grandmother's, a judgment about when the kimchi was ready helped determine what reached the table. Eating brings a body into a history already under way. How long any one encounter continues to matter to that body, or how its effects might mingle with those of a hundred other meals, may remain beyond what anyone can establish.</p>
+  <p>This instability does not set the body apart from other archives. Any archive survives only through repeated acts of keeping, and each of those acts alters what is kept. In a jar of yogurt that happens within days, and so it cannot be overlooked.</p>
+  <p>My footage gives me a date, a kitchen, a pair of pink gloves. A body offers no comparable way to call up a meal. Yet each time my grandmother's kimchi is eaten, her sense of when it is ready has a consequence for somebody besides herself. I still do not know how long she waited.</p>
+  <p class="last">I can taste what waiting did.</p>
+</section>
+
+<section data-k="notes" class="notes" id="notes">
+  <header><span class="chip">Notes</span></header>
+  <ol id="notelist">
+    <li>Hye Seon Song et al., “Microbial Niches in Raw Ingredients Determine Microbial Community Assembly during Kimchi Fermentation,” <i>Food Chemistry</i> 318 (2020), doi:10.1016/j.foodchem.2020.126481.</li>
+    <li>Bernard Stiegler, “Allegory of the Anthill: The Loss of Individuation in the Hyper-industrial Age,” in <i>Symbolic Misery</i>, vol. 1, trans. Barnaby Norman (Cambridge: Polity, 2014).</li>
+    <li>Bernard Stiegler, <i>Technics and Time, 3: Cinematic Time and the Question of Malaise</i>, trans. Stephen Barker (Stanford: Stanford University Press, 2011).</li>
+    <li>Maurizio Meloni, “Molecular Epigenetics, the Biology of Memory, and Biology as Memory” (2022), 35.</li>
+    <li>Meloni, 41.</li>
+    <li>W. W. T. Khine et al., “Recovery of <i>Lactobacillus casei</i> Strain Shirota (LcS) from Faeces of Healthy Singapore Adults after Intake of Fermented Milk,” <i>Beneficial Microbes</i> 10, no. 7 (2019): 721–28, doi:10.3920/BM2018.0173.</li>
+    <li>B. M. Watson, “Please Stop Calling Things Archives.”</li>
+  </ol>
+  <p class="colophon">Images in the field are drawn from <i>A Million Micro Plateaus</i> (2023): pattern extractions from microscope captures of yogurt, and stills from the kimchi footage.</p>
+</section>
+
+</article>
+</main>
+
+<script src="main.js?v=11"></script>
+</body>
+</html>
