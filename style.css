@@ -100,7 +100,7 @@ h2{font-weight:400;font-size:clamp(30px,2.7vw,42px);line-height:1.04;letter-spac
 p{margin:0 0 1.05em;color:#cfcec8}
 .interlude{font-size:23px;line-height:1.25;letter-spacing:-.015em;color:var(--ink);padding:0 0 24px;margin-bottom:28px;border-bottom:1px solid var(--line2)}
 .pull{font-size:23px;line-height:1.25;letter-spacing:-.015em;color:var(--ink);margin-top:1.5em}
-.last{font-size:clamp(32px,3vw,46px);line-height:1.05;letter-spacing:-.035em;color:var(--ink);margin-top:1.3em}
+.last{font-size:clamp(24px,2vw,30px);line-height:1.15;letter-spacing:-.035em;color:var(--ink);margin-top:1.3em}
 
 a.fn{font-family:var(--mono);font-size:9.5px;vertical-align:.75em;line-height:0;padding:1px 4px;margin-left:2px;color:var(--ink);background:#1a1a19;border:1px solid var(--line2);text-decoration:none;cursor:pointer}
 a.fn:hover,a.fn.open{background:var(--blue);border-color:var(--blue);color:#fff}

@@ -60,12 +60,10 @@
     const rows = o.kim ? [
       ['organism', o.s.name],
       ['source', 'cabbage, garlic'],
-      ['timing', 'unrecorded'],
     ] : [
       ['organism', o.s.name],
       ['source', 'starter, batch 41'],
       ['origin', 'Lao Beijing yogurt'],
-      ['chosen by', 'father'],
     ];
     if (decay <= 0) return rows;
     return rows.map(([k, v], r) => [k, k === 'organism' ? v : erode(v, decay, r * 31 + o.i)]);
